@@ -134,10 +134,12 @@ p {
 
 /* HERO */
 .hero {
-    width: 100%;
     display: flex;
     flex-wrap: wrap;
     gap: var(--spacing-medium);
+
+    width: 60%;
+    margin: 64px auto;
 }
 
 .hero-itemcard {
@@ -197,13 +199,15 @@ p {
 
 /* PROJECTS */
 .projects {
+    width: 60%;
+
     border-radius: var(--spacing-large);
     display: grid;
     grid-template-columns: 1fr 1fr;
     grid-template-areas: 
             "grid-title grid-title"
             "container container";
-    margin-bottom: 6rem;
+    margin: var(--spacing-xlarge) auto;
 }
 
 .projects-container {
@@ -323,7 +327,7 @@ p {
 }
 
 .projects-itemsImg {
-    width: 500px;
+    width: 100%;
     border-radius: var(--spacing-small);
 }
 
@@ -378,11 +382,6 @@ p {
 }
 
 /* ABOUT ME // OM MIG */
-.about {
-    width: 100vw;
-    height: 100vh;
-    padding: var(--spacing-medium);
-}
 
 .about-strengths{
     list-style: inside;
@@ -510,16 +509,11 @@ p {
     }
 
     .about {
-        background-image: url(images/about-390.png);
-        margin: 0;
         width: 100%;
         height: 50vh;
-
-        overflow: scroll;
     }
 
     .about-body {
-        width: 75%;
         padding-bottom: var(--spacing-medium);
     }
 
@@ -530,11 +524,7 @@ p {
 
 @media only screen and (min-width: 440px) {
     .about {
-        background-image: url(images/about-440.png);
-        margin: 0;
         width: 100%;
-
-        overflow: scroll;
     }
 }
 
@@ -560,14 +550,6 @@ p {
         visibility: hidden;
     }
 
-    .about {
-        background-image: url(images/about-1440.svg);
-        margin: 0;
-        width: 100%;
-
-        overflow: scroll;
-    }
-
     .hero-mobile{
         display: none;
     }
@@ -578,9 +560,8 @@ p {
     }
 
     .hero {
-        margin-top: var(--spacing-xlarge);
-        margin-bottom: var(--spacing-xlarge);
-        width: fit-content;
+        width: 60%;
+        margin: 64px auto;
     }
 
     .--empty-itemcard {
@@ -590,21 +571,26 @@ p {
     } 
 
     .skills-item {
-        width: 10%;
+        width: 15%;
+    ;
     }
 
     .skills {
-        margin: 0 var(--spacing-xlarge);
-        margin-bottom: var(--spacing-xlarge);
+        width: 60%;
+        margin: var(--spacing-xlarge) auto;
+    }
+
+    .about {
+        margin-bottom: var(--font-header-large)
     }
 
     .about-body{
-        width: 60%;
+        width: 100%;
     }
 
     .about-strengthsHeader {
         font-weight: bold;
-        padding-bottom: var(--spacing-small);
+        padding-bottom: var(--spacing-medium);
     }
     
     .about-body:nth-child(4) {
@@ -615,23 +601,15 @@ p {
     }
 
     .about {
-        height: fit-content;
-        padding: var(--spacing-xlarge);
+        width: 60%;
+        margin: var(--spacing-xlarge) auto;
     }
 
     .projects {
         display: block;
         margin: var(--spacing-xlarge);
+
+        margin: var(--spacing-xlarge) auto;
     }
 
 }
-
-/* @media only screen and (min-width: 1440px) {
-    .about {
-        background-image: url(images/about-1440.svg);
-        margin: 0;
-        width: 100%;
-
-        overflow: scroll;
-    }
-} */
