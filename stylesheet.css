@@ -96,9 +96,10 @@ main {
 }
 
 .hero {
-
+    width: 100%;
     display: flex;
-
+    padding-left: var(--spacing-xlarge);
+    padding-top: var(--spacing-large);
 }
 
 .hero_flt {
@@ -109,18 +110,20 @@ main {
 }
 
 .hero-text {
+    font-size: var(--font-medium-size);
     color: var(--primary-font-color);
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: flex-start;
-    gap: var(--spacing-xsmall);
+    gap: var(--spacing-small);
+    padding-left: var(--spacing-small);
 }
 
 .moon {
     position: absolute;
-    top: 50px;
-    left: 50px;
+    top: var(--spacing-medium);
+    left: var(--spacing-medium);
     width: 100px;
     opacity: 0.8;
 }
@@ -128,23 +131,23 @@ main {
 .cloud {
     background-color: var(--clouds);
     float: left;
-    left: 340px;
-    top: 200px;
+    left: calc(100%/2);
+    top: calc(100%/4);
     position: absolute;
     opacity: 0.8;
 }
 
 .cloud:nth-child(2) {
     float: left;
-    left: 250px;
-    top: 300px;
+    LEFT: calc(100%/2.2);
+    top: calc(100%/6);
     position: absolute;
     opacity: 0.8;
 }
 
 .cloud:nth-child(3) {
-    left: 700px;
-    top: 250px;
+    left: calc(100%/7);
+    top: calc(100%/8);
     float: right;
     position: absolute;
     opacity: 0.8;
@@ -152,24 +155,81 @@ main {
 
 .cloud:nth-child(4) {
     float: left;
-    left: 1150px;
-    top: 100px;
+    left: calc(100%/3);
+    top: calc(100%/10);
     position: absolute;
     opacity: 0.8;
 }
 
 .cloud:nth-child(5) {
     float: left;
-    left: 160px;
-    top: 50px;
+    left: calc(100%/5);
+    top: calc(100%/12);
     position: absolute;
     opacity: 0.8;
 }
 
 .cloud:nth-child(6) {
-    left: 160px;
-    top: 190px;
+    left: calc(100%/4);
+    top: calc(100%/4);
     float: right;
     position: absolute;
     opacity: 0.8;
 }
+
+/* @media screen and (max-width: 768px) {
+    body {
+        padding: 0 var(--spacing-xlarge);
+        height: 100vh;
+    }
+
+    .moon {
+        width: 80px;
+        top: 20px;
+        left: 20px;
+    }
+
+    .hero {
+        flex-direction: row;
+        align-items: center;
+        padding-left: 0;
+        padding-top: var(--spacing-xlarge);
+    }
+
+    .hero-text {
+        padding-left: 0;
+    }
+
+    .hero_flt {
+        width: 150px;
+    }
+
+    .cloud {
+        position: absolute;
+        left: calc(250px);
+        top: calc(30px);
+        opacity: 0.5;
+        gap: var(--spacing-small);
+    }
+
+    .cloud:nth-child(1) { 
+        left: 100%; 
+        top: 18%;
+    }
+    .cloud:nth-child(2) { 
+        left: 80%; 
+        top: 33%;
+    }
+    .cloud:nth-child(3) { 
+        left: 20%; 
+        top: 20%;
+    }
+    .cloud:nth-child(4) { 
+        left: 70%; 
+        top: 20%;
+    }
+    .cloud:nth-child(5) { 
+        left: 60%; 
+    }
+    
+} */
