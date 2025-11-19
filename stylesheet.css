@@ -27,11 +27,13 @@
     --font-header-xlarge: 48px;
 
     /* spacing sizes */
-    --spacing-xsmall: 8px;
-    --spacing-small: 12px;
-    --spacing-medium: 16px;
-    --spacing-large: 24px;
-    --spacing-xlarge: 32px;
+    --spacing-xsmall: .5rem;
+    --spacing-small: .75rem;
+    --spacing-medium: 1rem;
+    --spacing-large: 1.5rem;
+    --spacing-xlarge: 2rem;
+    --spacing-xxlarge: 4rem;
+    --spacing-xxxlarge: 6rem;
 }
 
 * {
@@ -54,10 +56,10 @@ body{
     background-repeat: no-repeat;
     backdrop-filter: blur(2px);
     
-    width: 100vw;
+    width: 100%;
     height: 100vh;
 
-    padding: 0 var(--spacing-xlarge);
+    padding: 0 var(--spacing-xxxlarge);
 
 }
 
@@ -82,7 +84,7 @@ h3 {
 }
 
 h4 {
-    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    font-family: "Fuzzy Bubbles", sans-serif;
     font-size: var(--font-header-small);
 }
 
@@ -90,6 +92,13 @@ p {
     font-family: "Fuzzy Bubbles", sans-serif;
     font-size: var(--font-medium-size);
     color: var(--primary-font-color);
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
 }
 
 main {
@@ -182,8 +191,50 @@ main {
 
 /* ------------------------ PROJEKTER ------------------------ */
 .projects {
-    padding-bottom: var(--spacing-xlarge);
+  padding-bottom: var(--spacing-xlarge);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-large);
 }
+
+.project-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-large);
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xsmall);
+
+  padding-right: 1.5rem;
+}
+
+.project-card a {
+  display: block;
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(18, 16, 14, 0.55);
+  border-radius: var(--spacing-small);
+  opacity: .85;
+  transition: opacity 0.3s ease;
+}
+
+.project-card a:hover .overlay {
+  opacity: 0;
+}
+
+.project-image {
+  width: 100%;
+  border-radius: var(--spacing-small);
+  box-shadow: var(--box-shadow);
+}
+
 
 
 /* ------------------------ OM MIG ------------------------ */
@@ -205,59 +256,10 @@ main {
 
 
 
-/* @media screen and (max-width: 768px) {
+@media screen and (max-width: 768px) {
     body {
         padding: 0 var(--spacing-xlarge);
-        height: 100vh;
-    }
-
-    .moon {
-        width: 80px;
-        top: 20px;
-        left: 20px;
-    }
-
-    .hero {
-        flex-direction: row;
-        align-items: center;
-        padding-left: 0;
-        padding-top: var(--spacing-xlarge);
-    }
-
-    .hero-text {
-        padding-left: 0;
-    }
-
-    .hero_flt {
-        width: 150px;
-    }
-
-    .cloud {
-        position: absolute;
-        left: calc(250px);
-        top: calc(30px);
-        opacity: 0.5;
-        gap: var(--spacing-small);
-    }
-
-    .cloud:nth-child(1) { 
-        left: 100%; 
-        top: 18%;
-    }
-    .cloud:nth-child(2) { 
-        left: 80%; 
-        top: 33%;
-    }
-    .cloud:nth-child(3) { 
-        left: 20%; 
-        top: 20%;
-    }
-    .cloud:nth-child(4) { 
-        left: 70%; 
-        top: 20%;
-    }
-    .cloud:nth-child(5) { 
-        left: 60%; 
+        /* height: 100vh; */
     }
     
-} */
+}
