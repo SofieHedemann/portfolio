@@ -58,9 +58,6 @@ body{
     
     width: 100%;
     height: 100vh;
-
-    padding: 0 var(--spacing-xxxlarge);
-
 }
 
 
@@ -75,6 +72,7 @@ h1, h2, h3, h4, h5, h6, li, strong {
 h1,h2 {
     font-family: "Rubik Bubbles", system-ui;
     font-size: var(--font-header-large);
+    padding: 0 var(--spacing-xxlarge);
     margin-bottom: var(--spacing-small);
 }
 
@@ -89,9 +87,10 @@ h4 {
 }
 
 p {
-    font-family: "Fuzzy Bubbles", sans-serif;
-    font-size: var(--font-medium-size);
+    /* font-family: "Fuzzy Bubbles", sans-serif; */
+    font-size: 1.25em;
     color: var(--primary-font-color);
+
 }
 
 ul {
@@ -100,6 +99,7 @@ ul {
     width: 100%;
     justify-content: space-around;
 }
+
 
 main {
     width: 100%;
@@ -195,12 +195,15 @@ main {
   display: flex;
   flex-direction: column;
   gap: var(--spacing-large);
+
+  padding: 0 var(--spacing-xxlarge);
 }
 
 .project-list {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: var(--spacing-large);
+  padding-bottom: var(--spacing-medium);
 }
 
 .project-card {
@@ -209,6 +212,13 @@ main {
   gap: var(--spacing-xsmall);
 
   padding-right: 1.5rem;
+}
+
+.project-cardBody {
+    padding: var(--spacing-small);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xsmall);
 }
 
 .project-card a {
@@ -231,8 +241,15 @@ main {
 
 .project-image {
   width: 100%;
+  height: 420px;
   border-radius: var(--spacing-small);
   box-shadow: var(--box-shadow);
+}
+
+.--designImg {
+  /* width: 100%; */
+  object-fit: cover;
+  background-position: 50% 50%;
 }
 
 
