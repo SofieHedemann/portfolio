@@ -206,12 +206,15 @@ main {
 
 .project-list {
     display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
     gap: var(--spacing-medium);
     /* padding: var(--spacing-large); */
     margin-bottom: var(--spacing-xlarge);
 }
 
 .project-card {
+    width: calc(100% / 3 - var(--spacing-medium) * 2);
     position: relative;
 
     box-shadow: inset 2px 2px 10px rgba(8, 8, 48, 0.75);
@@ -221,6 +224,7 @@ main {
     display: flex;
     flex-direction: column;
     gap: var(--spacing-xsmall);
+    flex-direction: wrap;
 
     padding: var(--spacing-xsmall);
 }
