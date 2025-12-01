@@ -1,25 +1,19 @@
-// DOM queries:
-const prevButton = document.querySelector('.slide-arrow-prev');
-const nextButton = document.querySelector('.slide-arrow-next');
-const slide = document.querySelector('.slide');
-const slidesContainer = document.querySelector('.slides-container');
+const mainSparkle = document.querySelector('.main-sparkle');
 
-// Tilføje eventlistener til de to knapper:
-prevButton.addEventListener('click', prevSlide);
-nextButton.addEventListener('click', nextSlide);
+document.addEventListener('mousemove', (e) => {
+  // Move the main sparkle
+  mainSparkle.style.left = e.pageX + 'px';
+  mainSparkle.style.top = e.pageY + 'px';
 
-// Function som anvendes når det bliver klikket på en af prev knappen:
-function prevSlide(){
-    const slideWidth = slide.clientWidth;
-    slidesContainer.scrollLeft -= slideWidth;
-}
-// Ref. til clientWidth: https://developer.mozilla.org/en-US/docs/Web/API/Element/clientWidth
+  // Create trail sparkles
+  const trail = document.createElement('div');
+  trail.classList.add('sparkle-trail');
+  trail.textContent = '✦';
+  trail.style.left = e.pageX + 'px';
+  trail.style.top = e.pageY + 'px';
 
-// Function som anvendes når det bliver klikket på en af next knappen:
-function nextSlide(){
-    const slideWidth = slide.clientWidth;
-    slidesContainer.scrollLeft += slideWidth; 
-    // ovenstående linje kan også skrives sådan: slidesContainer.scrollLeft = slidesContainer.scrollLeft + slideWidth
-}
+  document.body.appendChild(trail);
 
-// Ref. til '+=' operator: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Addition_assignment 
+  // Remove trail after fade
+  setTimeout(() => trail.remove(), 700);
+});

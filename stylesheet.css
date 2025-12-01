@@ -58,6 +58,8 @@ body{
     
     width: 100%;
     /* height: 100%; */
+
+    cursor: none;
 }
 
 
@@ -101,6 +103,47 @@ ul {
     width: 100%;
 }
 
+/* cursor magic */
+
+/* Main cursor sparkle */
+.main-sparkle {
+  position: fixed;
+  pointer-events: none;
+  z-index: 999999;
+  font-size: 20px;
+  opacity: 0.9;
+  color: #fff;
+  text-shadow: 
+    0 0 6px #b37fff,
+    0 0 12px #d5b3ff,
+    0 0 20px #a475ff;
+  transform: translate(-50%, -50%);
+  transition: transform 0.05s linear;
+}
+
+/* Trail sparkles */
+.sparkle-trail {
+  position: fixed;
+  pointer-events: none;
+  z-index: 999998;
+  font-size: 12px;
+  color: #fff;
+  opacity: 0.9;
+  text-shadow:
+    0 0 4px #c69cff,
+    0 0 8px #e6d2ff;
+  animation: trailFade 0.8s forwards ease-out;
+}
+
+@keyframes trailFade {
+  0% { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; transform: scale(0.3); }
+}
+
+
+
+/* the end */
+
 .header {
     padding-top: var(--spacing-small);
     padding-bottom: var(--spacing-small);
@@ -116,7 +159,7 @@ ul {
     background: var(--secondary-color);
 }
 
-span {
+.largeHeader {
     display: block;
 
     font-family: "Rubik Bubbles", system-ui;
@@ -199,6 +242,15 @@ main {
 
 
 /* ------------------------ PROJEKTER ------------------------ */
+
+.projectHeader {
+  text-shadow: 0 0 24px var(--project-color-3);
+    
+}
+
+
+
+
 .projects {
     width: 80%;
     margin: 0 auto;

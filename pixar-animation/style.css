@@ -74,7 +74,7 @@ img {
 .container {
     position: relative;
 
-    width: 100vw;
+    width: 100%;
     height: 100vh;
 
     display: flex;
@@ -83,10 +83,23 @@ img {
 }
 
 .content {
+    width: 100%;
+    height: 100%;
+
     display: flex;
+    flex-direction: column;
     gap: 0.5rem;
 
     margin-bottom: 1.5rem;
+}
+
+.movies {
+    width: 90%;
+    height: 300px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
 }
 
 section {
