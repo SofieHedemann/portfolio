@@ -4,57 +4,130 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gluten:wght@100..900&display=swap" rel="stylesheet">
     <title>Document</title>
 </head>
 <body>
-    <main class="container">
-        <div class="imp"></div>
 
-        <img src="images/scale.jpg" alt="">
-        
-        <article class="holder">
-            <article class="content">
-                <h2>News</h2>
-                <section class="movies">
-                    <section>
-                        <img src="images/" alt="">
-                    </section>
-                    <section></section>
-                    <section></section>
-                    <section></section>
-                    <section></section>
+    <header>
+        <nav>
+            <img class="logo" src="images/logo.png" alt="">
+            <ul>   
+                <li> 
+                    <a href="#"> Home </a> 
+                </li>
+                <li> 
+                    <a href="#"> Search </a> 
+                </li>
+                <li> 
+                    <a href="#"> Watchlist </a> 
+                </li>
+                <li> 
+                    <a href="#"> Movies </a> 
+                </li>
+                <li> 
+                    <a href="#"> Series </a> 
+                </li>
+                <li> 
+                    <a href="#"> Originals </a> 
+                </li>
+            </ul>
+        </nav>
+    </header>
+    
+<main class="container">
+
+    <div class="imp"></div>
+    <img class="backgroundImage" src="images/scale2.webp" alt="Background image">
+    
+    <!-- <img src="images/pixars.jpg" alt=""> -->
+
+    <section class="holder">
+        <!-- News -->
+        <section class="content">
+            <h2>News</h2>
+            <section class="movies">
+                <section class="movie">
+                    <img class="movieImg" src="images/ELIO.webp" alt="Elio movie poster">
                 </section>
-            </article>
-            <article class="content">
-                <h2>If you're feeling nostalgic</h2>
-                <section class="movies">
-                    <section></section>
-                    <section></section>
-                    <section></section>
-                    <section></section>
-                    <section></section>
+                <section class="movie">
+                    <img class="movieImg" src="images/insideout.webp" alt="Inside Out movie poster">
                 </section>
-            </article>
-            <article class="content">
-                <h2>You have no clue what your kids are talking about</h2>
-                <section></section>
-                <section></section>
-                <section></section>
-                <section></section>
-                <section></section>
-            </article>
-            <article class="content">
-                <h2>Upcoming; not yet here but will be</h2>
-                <section></section>
-                <section></section>
-                <section></section>
-                <section></section>
-                <section></section>
-            </article>
-        </article>
-           
-       
-    </main>
+                <section class="movie">
+                    <img class="movieImg" src="images/red.webp" alt="Turning Red movie poster">
+                </section>
+                <section class="movie">
+                    <img class="movieImg" src="images/elemental.jpeg" alt="Elemental movie poster">
+                </section>
+                <section class="movie">
+                    <img class="movieImg" src="images/up.jpg" alt="Up movie poster">
+                </section>
+                <section class="movie">
+                    <img class="movieImg" src="images/gooddino.jpg" alt="Good Dinosaur movie poster">
+                </section>
+                <section class="movie">
+                    <img class="movieImg" src="images/cars.jpg" alt="Cars movie poster">
+                </section>
+                <section class="movie">
+                    <img class="movieImg" src="images/up.jpg" alt="Up movie poster">
+                </section>
+                <section class="movie">
+                    <img class="movieImg" src="images/WALL-E.webp" alt="WALL-E movie poster">
+                </section>
+                <section class="movie">
+                    <img class="movieImg" src="images/monstersinc.webp" alt="Monsters Inc movie poster">
+                </section>
+            
+            </section>
+        </section>
+
+        <!-- Nostalgia -->
+        <section class="content">
+            <h2>If you're feeling nostalgic</h2>
+            <section class="movies">
+                <section class="movie">
+                    <img class="movieImg" src="images/up.jpg" alt="Up movie poster">
+                </section>
+                <section class="movie">
+                    <img class="movieImg" src="images/WALL-E.webp" alt="WALL-E movie poster">
+                </section>
+                <section class="movie">
+                    <img class="movieImg" src="images/monstersinc.webp" alt="Monsters Inc movie poster">
+                </section>
+            </section>
+        </section>
+
+        <!-- Kids -->
+        <section class="content">
+            <h2>You have no clue what your kids are talking about</h2>
+            <section class="movies">
+                <section class="movie">
+                    <img class="movieImg" src="images/gooddino.jpg" alt="Good Dinosaur movie poster">
+                </section>
+                <section class="movie">
+                    <img class="movieImg" src="images/cars.jpg" alt="Cars movie poster">
+                </section>
+                
+            </section>
+        </section>
+
+        <!-- Upcoming -->
+        <section class="content">
+            <h2>Upcoming; not yet here but will be</h2>
+            <section class="movies">
+                <section class="movie">
+                    <img class="movieImg" src="images/hoppers.jpeg" alt="Upcoming movie poster">
+                </section>
+                <section class="movie">
+                    <img class="movieImg" src="images/buzz.jpg" alt="Buzz Lightyear movie poster">
+                </section>
+                
+            </section>
+        </section>
+    </section>
+</main>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
     <script src="script.js"></script>
