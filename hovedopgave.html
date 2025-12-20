@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="stylesheet.css">
+     <link rel="stylesheet" href="hovedopgave.css">
     <link rel="icon" type="image/png" href="images/logo.png">
     <title> I Hovedopgave</title>
 </head>
@@ -14,25 +15,22 @@
     <nav>
       <ul>
         <li>
-          <a href="#Hovedopgave">Hovedopgave</a>
+          <a href="#hovedopgave">Hovedopgave</a>
         </li>
         <li>
-          <a href="#Process">Process</a>
+          <a href="#process">Process</a>
         </li>
         <li>
           <a href="#prototype">Prototype</a>
         </li>
-        <!-- <li>
-          <a href="#Contact"></a>
-        </li> -->
           <li>
-          <a href="#Update">Opdatering</a>
+          <a href="#update">Opdatering</a>
         </li>
       </ul>
     </nav>
   </header>
 
-    <main class="hovedopgave" id="Hovedopgave">
+    <main class="hovedopgave" id="hovedopgave">
         <a href="index.html">&#8619; Gå tilbage</a>
         <h1>Hovedopgave</h1>
 
@@ -48,167 +46,221 @@
             
           <img class="dividerImg" src="images/divider.png" alt="">
 
-            <section class="process" id="Process">
+            <section class="process" id="process">
               <h2 class="processHeader">Proces</h2>
                 <p>Vi gjorde brug af Design thinking metoden ...</p>
+                <p>Fold områderne ud for at få mere information.</p>
 
-                <h3>Empathize</h3>
-                <p>I et møde med virksomhedens marketingsansvarlig afdækkede vi, at deres nuværende hjemmeside skaber forvirring hos potentielle kunder. Materialet fra messer og præsentationer matcher ikke hjemmesiden, og det er uklart, hvad de egentlig tilbyder.
+                <details>
+                  <summary>Empathize</summary>
+                  I et møde med virksomhedens marketingsansvarlig afdækkede vi, at deres nuværende hjemmeside skaber forvirring hos potentielle kunder. Materialet fra messer og præsentationer matcher ikke hjemmesiden, og det er uklart, hvad de egentlig tilbyder.
 
-                Bannervideoen fokuserer på medarbejdere fremfor produkter, og kunderne kan ikke hurtigt forstå virksomhedens ydelser. Vi anbefalede derfor, at hjemmesiden tydeligt afspejler messernes visuelle stil og farvekodning – lyserød og blå – og adskiller haptiske og akustiske produkter på separate sider for bedre overskuelighed.</p>
+                  Bannervideoen fokuserer på medarbejdere fremfor produkter, og kunderne kan ikke hurtigt forstå virksomhedens ydelser. Vi anbefalede derfor, at hjemmesiden tydeligt afspejler messernes visuelle stil og farvekodning – lyserød og blå – og adskiller haptiske og akustiske produkter på separate sider for bedre overskuelighed.
+                </details>
+
+                <details>
+                  <summary>Think Aloud Test</summary>
+                  <p>Vi har udført en Think Aloud test på 3 personer for at finde ud, hvad der skal ligges fokus på i vores 
+                  re-design. Vi har følgende begrundelse for undersøgelsen…  
+                  "Vi ønsker at finde aspekter, hvor hjemmesiden kan være svær at bruge/navigere rundt på/finde 
+                  produkter/se hvad virksomhed laver og om det er tydeligt.” 
+                  Vi har følgende Think Aloud test scenarioer til virksomhedens daværende hjemmeside - foråret 2024. De har efterfølgende fået opdateret deres hjemmeside siden.</p>
+                  
+                  <details class="scenarios">
+                    <summary>Scenario 1:</summary>
+                      <p>Du er fra en virksomhed der skal til at producere produkter, men I mangler nogle akustiske 
+                      applikationer. Du er på udkig efter virksomheder der laver disse og du finder frem til virksomheden. </p>
+                      <ul class="process-UL">
+                      <li>Hvor kan du se hvad for nogle typer af akustiske applikationer de har og om de har nogle til biler? </li>
+                      <li>Du synes de akustiske applikationer er spændende og vil gerne høre mere, hvordan kommer du i 
+                        kontakt med Virksomheden? </li>
+                  </ul>
+                  </details>
+                  
+                  <details class="scenarios">
+                    <summary>Scenario 2:</summary>
+                      <p>Du er en indkøber til din virksomhed og du er stødt på Virksomheden, som har haptiske produkter, som din 
+                      virksomhed muligvis kan gøre brug af.</p>
+                      <ul class="process-UL">
+                        <li>Du har en gruppe medarbejdere, som arbejder med haptisk feedback af knapper i biler, så du vil 
+                        gerne finde noget, som I kan bruge til jeres nye produkter indenfor Automotives?  </li>
+                        <li>Du har til været til messe, hvor du har hørt om ArFi, som måler haptisk feedback og du vil se om 
+                        Virksomheden har noget lignende eller det samme </li>
+                      </ul>
+                  </details>
+
+                  <details class="scenarios">
+                    <summary>Scenario 3:</summary>
+                    <ul class="process-UL">
+                        <li>Er det tydeligt hvad Virksomheden tilbyder af produkter og kvalitet?   </li>
+                        <li>Klik rundt på hjemmesiden. Minder hjemmesiden om det samme fra messen?  </li>
+                        <li>Du vil gerne vide mere om Virksomheden, hvor finder du information om dem henne?   </li>
+                    </ul>
+                  </details>
+
+                </details>
+              
                 
                 <img class="dividerImg" src="images/divider.png" alt="">
+                
+                <details>
+                  <summary>Define</summary>
+                  <p>Vores Think Aloud test viste, at der ikke var en sammenhæng mellem virksomheden fremviste sig selv på messer mm. og hjemmesiden, hvilket kan skabe forvirring om hvorvidt man har fat i den rigtige virksomhed. Fx - man skulle bevæge sig længere ind på siden for at komme til selve produkt billeder, da man først bliver mødt af tegnet skitseringer af produkterne.</p>
+                </details>
 
-                <h4>Think Aloud Test</h4>
-                <p>Vi har udført en Think Aloud test på 3 personer for at finde ud, hvad der skal ligges fokus på i vores 
-                re-design. Vi har følgende begrundelse for undersøgelsen…  
-                "Vi ønsker at finde aspekter, hvor hjemmesiden kan være svær at bruge/navigere rundt på/finde 
-                produkter/se hvad virksomhed laver og om det er tydeligt.” 
-                Vi har følgende Think Aloud test scenarioer til virksomhedens daværende hjemmeside - foråret 2024. De har efterfølgende fået opdateret deres hjemmeside siden.</p>
-                
-                <strong>Scenario 1:</strong>
-                <p>Du er fra en virksomhed der skal til at producere produkter, men I mangler nogle akustiske 
-                applikationer. Du er på udkig efter virksomheder der laver disse og du finder frem til virksomheden. </p>
-                <ul class="process-UL">
-                    <li>Hvor kan du se hvad for nogle typer af akustiske applikationer de har og om de har nogle til biler? </li>
-                    <li>Du synes de akustiske applikationer er spændende og vil gerne høre mere, hvordan kommer du i 
-                kontakt med Virksomheden? </li>
-                </ul>
-               
-                <strong>Scenario 2:</strong>
-                <p>Du er en indkøber til din virksomhed og du er stødt på Virksomheden, som har haptiske produkter, som din 
-                virksomhed muligvis kan gøre brug af.</p>
-                <ul class="process-UL">
-                    <li>Du har en gruppe medarbejdere, som arbejder med haptisk feedback af knapper i biler, så du vil 
-                    gerne finde noget, som I kan bruge til jeres nye produkter indenfor Automotives?  </li>
-                    <li>Du har til været til messe, hvor du har hørt om ArFi, som måler haptisk feedback og du vil se om 
-                    Virksomheden har noget lignende eller det samme </li>
-                </ul>
-                
-                <strong>Scenario 3:</strong>
-                <p>Du har mødt Virksomheden på en messe og er nu gået ind på deres hjemmeside for at se hvad de kan tilbyde. </p>
-                <ul class="process-UL">
-                    <li>Er det tydeligt hvad Virksomheden tilbyder af produkter og kvalitet?   </li>
-                    <li>Klik rundt på hjemmesiden. Minder hjemmesiden om det samme fra messen?  </li>
-                    <li>Du vil gerne vide mere om Virksomheden, hvor finder du information om dem henne?   </li>
-                </ul>
-                
                 <img class="dividerImg" src="images/divider.png" alt="">
+                
+                <details>
+                  <summary>Ideate</summary>
+                  
+                  <details class="scenarios">
+                    <summary>Design og brugeroplevelse</summary>
+                    <p>Hjemmesiden skal være responsiv, visuelt enkel og let at navigere. Et farvehierarki på maks. fem farver gør det lettere for brugeren at orientere sig, og grafiske elementer bør kun bruges, hvis de understøtter forståelsen. Navigationen skal være intuitiv, eventuelt suppleret af søgefunktion og breadcrumbs, så brugeren hurtigt kan finde information. Ifølge Doherty’s Threshold (Yablonski, u.d.) bliver brugere frustrerede ved loadtider over 400 ms. Derfor skal hjemmesiden straks kommunikere, hvad virksomheden laver.</p>
+                  </details>
 
-                <h3>Define</h3>
-                <p>Vores Think Aloud test viste, at der ikke var en sammenhæng mellem virksomheden fremviste sig selv på messer mm. og hjemmesiden, hvilket kan skabe forvirring om hvorvidt man har fat i den rigtige virksomhed. Fx - man skulle bevæge sig længere ind på siden for at komme til selve produkt billeder, da man først bliver mødt af tegnet skitseringer af produkterne.</p>
+                  <details class="scenarios">
+                    <summary>Konvertering og guidet navigation</summary>
+                    <p>For at øge konverteringen kan man arbejde med tydelige entry points, der guider brugeren direkte til relevante løsninger. Eksempler kan være en klar overskrift, der spørger “Hvordan kan vi hjælpe dig?” efterfulgt af bokse med konkrete hjælpekategorier – eller segmenterede valg, hvor produkterne opdeles efter specifikke målgrupper eller behov. På den måde bliver brugeren ledt det rigtige sted hen med det samme.</p>
+                  </details>
 
-                <h3>Ideate</h3>
-                <strong>Design og brugeroplevelse</strong>
-                <p>Hjemmesiden skal være responsiv, visuelt enkel og let at navigere. Et farvehierarki på maks. fem farver gør det lettere for brugeren at orientere sig, og grafiske elementer bør kun bruges, hvis de understøtter forståelsen. Navigationen skal være intuitiv, eventuelt suppleret af søgefunktion og breadcrumbs, så brugeren hurtigt kan finde information. Ifølge Doherty’s Threshold (Yablonski, u.d.) bliver brugere frustrerede ved loadtider over 400 ms. Derfor skal hjemmesiden straks kommunikere, hvad virksomheden laver.</p>
+                  <details class="scenarios">
+                    <summary>Hastighed og ydeevne</summary>
+                    <p>Ifølge Gilfillan (2024) og Doherty’s Threshold vil en loadtid over tre sekunder påvirke både brugeroplevelsen og SEO negativt. Hurtig performance er derfor essentiel.</p>
+                  </details>
 
-                <strong>Konvertering og guidet navigation</strong>
-                <p>For at øge konverteringen kan man arbejde med tydelige entry points, der guider brugeren direkte til relevante løsninger. Eksempler kan være en klar overskrift, der spørger “Hvordan kan vi hjælpe dig?” efterfulgt af bokse med konkrete hjælpekategorier – eller segmenterede valg, hvor produkterne opdeles efter specifikke målgrupper eller behov. På den måde bliver brugeren ledt det rigtige sted hen med det samme.</p>
-
-                <strong>Hastighed og ydeevne</strong>
-                <p>Ifølge Gilfillan (2024) og Doherty’s Threshold vil en loadtid over tre sekunder påvirke både brugeroplevelsen og SEO negativt. Hurtig performance er derfor essentiel.</p>
-
-                <strong>Mobilvenlighed</strong>
-                <p>Marketing (2021) viser, at 80% af B2B-købere bruger mobilen i arbejdstiden, og 60% rapporterer, at mobiloplevelsen påvirker en købsbeslutning. Et responsivt design er derfor nødvendigt for at sikre en ensartet oplevelse på tværs af enheder.</p>
-
-                <strong>Brainstorm</strong>
-                <p>Da hjemmesiden er for en allerede etableret virksomhed med en eksisterende how-to, når det kommer 
-                  til hvordan de sælger og præsenterer dem selv, fik vi en liste af elementer, som vi skulle have in 
-                  mente, når vi gik i gang med at re-designe via sketches, wireframes, og High Fidelity mockups. 
-                  Undervejs i Ideation forløbet, har vi haft løbende møder og e-mails med virksomheden med løbende 
-                  feedback enten ugentligt eller hver anden uge. 
-                  Dette inkludererede brand farver til det haptiske og akustiske. Disse skulle også have hver deres 
-                  informations flow på deres individuelle side, som skal stemme overens med det, som de har i deres 
-                  præsentation. De ville også meget gerne have 6 knapper i toppen af både haptic og acoustic med 
-                  følgende punkter: About, Applications, Technology, Toolbox, Partner, og Blog. Selve 
-                  blog/nyheds skal altid lede hen til den samme side uanset hvilken side brugeren er på.  
-                  Da de små detaljer kom på plads, gik vi tilbage til selve knap sektionen i toppen af haptic og acoustics 
-                  siden.</p>
-                  <p>Eksempel nedenunder:</p>
-                  <div class="container">
-                    <div class="box">Box 1</div>
-                    <div class="box">Box 2</div>
-                    <div class="box">Box 3</div>
-                    <div class="box">Box 4</div>
-                    <div class="box">Box 5</div>
-                    <div class="box">Box 6</div>
-                  </div>
+                  <details class="scenarios">
+                    <summary>Mobilvenlighed</summary>
+                    <p>Marketing (2021) viser, at 80% af B2B-købere bruger mobilen i arbejdstiden, og 60% rapporterer, at mobiloplevelsen påvirker en købsbeslutning. Et responsivt design er derfor nødvendigt for at sikre en ensartet oplevelse på tværs af enheder.</p>
+                  </details>
+                </details>
+                
+                <details>
+                 <summary>Brainstorm</summary>
+                  <p>Da hjemmesiden er for en allerede etableret virksomhed med en eksisterende how-to, når det kommer 
+                    til hvordan de sælger og præsenterer dem selv, fik vi en liste af elementer, som vi skulle have in 
+                    mente, når vi gik i gang med at re-designe via sketches, wireframes, og High Fidelity mockups. 
+                    Undervejs i Ideation forløbet, har vi haft løbende møder og e-mails med virksomheden med løbende 
+                    feedback enten ugentligt eller hver anden uge. 
+                    Dette inkludererede brand farver til det haptiske og akustiske. Disse skulle også have hver deres 
+                    informations flow på deres individuelle side, som skal stemme overens med det, som de har i deres 
+                    præsentation. De ville også meget gerne have 6 knapper i toppen af både haptic og acoustic med 
+                    følgende punkter: About, Applications, Technology, Toolbox, Partner, og Blog. Selve 
+                    blog/nyheds skal altid lede hen til den samme side uanset hvilken side brugeren er på.  
+                    Da de små detaljer kom på plads, gik vi tilbage til selve knap sektionen i toppen af haptic og acoustics 
+                    siden.</p>
+                    <p>Eksempel nedenunder:</p>
+                    <div class="container">
+                      <div class="box">Box 1</div>
+                      <div class="box">Box 2</div>
+                      <div class="box">Box 3</div>
+                      <div class="box">Box 4</div>
+                      <div class="box">Box 5</div>
+                      <div class="box">Box 6</div>
+                    </div>
+                </details>
 
                 <img class="dividerImg" src="images/divider.png" alt="">
 
                 <section class="prototype" id="prototype">
-                  <h3>Prototyping</h3>
+                  <details>
+                    <summary>Prototyping</summary>
+                    
+                    <details class="scenarios">
+                      <summary>Sketch</summary>
 
-                  <h4>Sketch</h4>
-                  <p>Vi har benyttet os af Crazy 8’s, (Google, u.d.), (Linda, 2020), metoden til dette for at skabe vores 
-                    sketches for at få så mange ideer ud på papir som muligt til selve forsiden for at have en ide om 
-                    hvordan og hvorledes den kan bygges op.</p>
-                  <p>Vi benyttede denne metode til at komme hurtigt ud med nogle ideer før vi går i gang med at søge 
-                    efter inspiration. Dette er for at vi heller ikke bliver påvirket mere end nødvendt. Til Crazy 8’s har vi 
-                    taget udgangspunkt i mobilstørrelsen. </p>
-                  <section>
-                    <img class="prototypeImg" src="images/hovedopgave-sketch.png" alt="">
-                    <img class="prototypeImg" src="images/hovedopgave-sketch3.jpg" alt="">
-                  </section>
+                      <p>Vi har benyttet os af Crazy 8’s, (Google, u.d.), (Linda, 2020), metoden til dette for at skabe vores 
+                        sketches for at få så mange ideer ud på papir som muligt til selve forsiden for at have en ide om 
+                        hvordan og hvorledes den kan bygges op.</p>
+                      <p>Vi benyttede denne metode til at komme hurtigt ud med nogle ideer før vi går i gang med at søge 
+                        efter inspiration. Dette er for at vi heller ikke bliver påvirket mere end nødvendt. Til Crazy 8’s har vi 
+                        taget udgangspunkt i mobilstørrelsen. </p>
+                      <section>
+                        <img class="prototypeImg" src="images/hovedopgave-sketch.png" alt="">
+                        <img class="prototypeImg" src="images/hovedopgave-sketch3.jpg" alt="">
+                      </section>
+                    </details>
 
+                    <details class="scenarios">
+                      <summary>Wireframes</summary>
+                      <img class="prototypeImg" src="images/hovedopgave-prototype.jpg" alt="">
+                    </details>
+
+                    <details class="scenarios">
+                      <summary>Inspiration</summary>
+                      <p>Da vi blev færdige med vores sketches, gik vi i gang med at søge efter inspiration. Da vi gerne vil 
+                        følge Jakob’s Law i forhold til hvad andre virksomheder i samme branche gør, vil det være essentielt 
+                        at lede efter inspiration den vej i gennem. Efter at have kigget på andre virksomheder i samme 
+                        branche, blev der kigget på Dribbble for at få ideer til diverse komponenter, farver og hero elementet.</p>
+                        <section>
+                          <img class="prototypeImg --inspo" src="images/hovedopgave-inspiration1.jpg" alt="">
+                        </section>
+                    </details>
+                  </details>
+
+                  <details>
+                    <summary>Iterationer</summary>
+
+                    <details class="scenarios">
+                      <summary>Layout og visuel identitet</summary>
+                      <p>Deres messestand og præsentationer har et andet udtryk end hjemmesiden, så det vil styrke genkendeligheden at overføre flere af disse elementer — især farverne: mørk blå (akustik), pink (haptik) og den lyse rosa, som både LinkedIn og messerne bruger. Testpersoner efterlyste netop denne rosa farve, så den kan med fordel bruges fx i toppen af navigationen. Samme tilgang kan bruges med deres teknologibilleder, opsætning og de grafiske “skyer”, som kan implementeres på en mere moderne måde.Deres messestand og præsentationer har et andet udtryk end hjemmesiden, så det vil styrke genkendeligheden at overføre flere af disse elementer — især farverne: mørk blå (akustik), pink (haptik) og den lyse rosa, som både LinkedIn og messerne bruger. Testpersoner efterlyste netop denne rosa farve, så den kan med fordel bruges fx i toppen af navigationen. Samme tilgang kan bruges med deres teknologibilleder, opsætning og de grafiske “skyer”, som kan implementeres på en mere moderne måde. </p>   
+                    </details>
+
+                    <details class="scenarios">
+                      <summary>Illustrationer</summary>
+                      <p>Brugerne blev forvirrede over de tegnede illustrationer, fordi de ikke afspejlede det faktiske produkt. Derfor bør egentlige produktbilleder bruges i stedet — gerne frilagte for et rent udtryk. Hvis illustrationer fortsat ønskes (pga. kundetilpasninger), bør de mærkes tydeligt med tekst om, at produktet er specialfremstillet og derfor vises som illustration.</p>
+                    </details>
+
+                    <details class="scenarios">
+                      <summary>Farver</summary>
+                      <p>Navigationen virker uoverskuelig, så den bør struktureres efter virksomhedens vigtigste områder: Om Grewus, Haptisk og Akustisk. Dropdown-menuen gøres mere læsbar ved at venstrestille teksten og give hvert punkt sin egen linje, så afstandene ikke skaber forvirring. “Product catalog” omdøbes til “All products” for at undgå misforståelser. Testpersonerne kunne godt lide den to-linjede menubar, så den bør bevares, da den giver bedre overblik.</p>
+                      <img class="prototypeImg --inspo" src="images/Haptics_iterations.png" alt="">
+                    </details>
+                  </details>
+                                                  
                   <img class="dividerImg" src="images/divider.png" alt="">
-
-                  <h4>Wireframes</h4>
-                  <img class="prototypeImg" src="images/hovedopgave-prototype.jpg" alt="">
-
-                  <h4>Inspiration</h4>
-                  <p>Da vi blev færdige med vores sketches, gik vi i gang med at søge efter inspiration. Da vi gerne vil 
-                    følge Jakob’s Law i forhold til hvad andre virksomheder i samme branche gør, vil det være essentielt 
-                    at lede efter inspiration den vej i gennem. Efter at have kigget på andre virksomheder i samme 
-                    branche, blev der kigget på Dribbble for at få ideer til diverse komponenter, farver og hero elementet.</p>
-                    <section>
-                      <img class="prototypeImg --inspo" src="images/hovedopgave-inspiration1.jpg" alt="">
-                    </section>
-                  
-                  
-                  <img class="dividerImg" src="images/divider.png" alt="">
-
-                  <h4>Iterationer</h4> 
-                  <strong>Layout og visuel identitet</strong>
-                  <p>Deres messestand og præsentationer har et andet udtryk end hjemmesiden, så det vil styrke genkendeligheden at overføre flere af disse elementer — især farverne: mørk blå (akustik), pink (haptik) og den lyse rosa, som både LinkedIn og messerne bruger. Testpersoner efterlyste netop denne rosa farve, så den kan med fordel bruges fx i toppen af navigationen. Samme tilgang kan bruges med deres teknologibilleder, opsætning og de grafiske “skyer”, som kan implementeres på en mere moderne måde.Deres messestand og præsentationer har et andet udtryk end hjemmesiden, så det vil styrke genkendeligheden at overføre flere af disse elementer — især farverne: mørk blå (akustik), pink (haptik) og den lyse rosa, som både LinkedIn og messerne bruger. Testpersoner efterlyste netop denne rosa farve, så den kan med fordel bruges fx i toppen af navigationen. Samme tilgang kan bruges med deres teknologibilleder, opsætning og de grafiske “skyer”, som kan implementeres på en mere moderne måde. </p>   
-
-                  <strong>Illustrationer</strong>
-                  <p>Brugerne blev forvirrede over de tegnede illustrationer, fordi de ikke afspejlede det faktiske produkt. Derfor bør egentlige produktbilleder bruges i stedet — gerne frilagte for et rent udtryk. Hvis illustrationer fortsat ønskes (pga. kundetilpasninger), bør de mærkes tydeligt med tekst om, at produktet er specialfremstillet og derfor vises som illustration.</p>
-
-                  <strong>Farver</strong>
-                  <p>Navigationen virker uoverskuelig, så den bør struktureres efter virksomhedens vigtigste områder: Om Grewus, Haptisk og Akustisk. Dropdown-menuen gøres mere læsbar ved at venstrestille teksten og give hvert punkt sin egen linje, så afstandene ikke skaber forvirring. “Product catalog” omdøbes til “All products” for at undgå misforståelser. Testpersonerne kunne godt lide den to-linjede menubar, så den bør bevares, da den giver bedre overblik.</p>
-
-                  <img class="prototypeImg --inspo" src="images/Haptics_iterations.png" alt="">
-
-                  <img class="dividerImg" src="images/divider.png" alt="">
-
-                  <h2>Finalised version</h2>
-                  <img class="hovedopgaveHeroImg" src="images/HeroShowcase2.png" alt="">
-                  <p></p>
-
-                  <section>
-                    <img class="prototypeImg --inspo" src="images/FInalAcoustics-desktop.png" alt="" >
-                    <img class="prototypeImg --inspo" src="images/FinalHaptics-desktop.png" alt="">
-                  </section>
                 </section>
+              </section>
             </section>
-        </section>
-        
-        <h3 id="Update">Desktop version</h3>
-        <section class="desktop --hovedopgave-desktop">
-            <img class="hovedopgave-img --desktopImg" src="images/hovedopgave-forside.png" alt="">
-            <img class="hovedopgave-img --desktopImg" src="images/Acoustics-desktop.png" alt="">
-            <img class="hovedopgave-img --desktopImg" src="images/Haptics-desktop.png" alt="">
-        </section>
+            
 
-        <section class="mobile-body --hovedopgave-mobile">
-            <h2>Mobile version</h2>
-            <section class="mobile">
-                <img class="hovedopgave-img --mobileImg" src="images/hovedopgave-forside-mobile.png" alt="">
-                <img class="hovedopgave-img --mobileImg" src="images/Hovedopgave-acoustic-mobile.png" alt="">
-                <img class="hovedopgave-img --mobileImg" src="images/Hovedopgave-haptic.png" alt="">
+            <section>
+
+              <h2>Finalised version</h2>
+              <img class="hovedopgaveHeroImg" src="images/HeroShowcase2.png" alt="">
+              <p></p>
+              
+              <h4>Desktop</h4>
+              <section class="finalVersion">
+                <img class="prototypeImg --inspo" src="images/FInalAcoustics-desktop.png" alt="" >
+                <img class="prototypeImg --inspo" src="images/FinalHaptics-desktop.png" alt="">
+              </section>
+              <h4>Mobile</h4>
+              <section class="finalVersion">
+                <img class="prototypeImg --inspo" src="images/Final-acoustics-mobile.png" alt="" >
+                <img class="prototypeImg --inspo" src="images/FinalHaptics-mobile.png" alt="">
+              </section>
             </section>
-        </section>
+
+
+         <section class="update">
+          <h2>Opdateret version</h2>
+          <p>Efter aflevering gik vi igang med et flow chart, brugerrejse, målgrupper og kom med et endegyldigt bud på hvordan hjemmesiden også kunne se ud. Vi nåede ikke at lave endnu en Think Aloud Test med forskellige scenarioer, men hvis tiden havde været der, ville det have været super for at få slutbrugerens feedback til hvad der virker og ikke virker.</p>
+           <h3 id="update">Desktop version</h3>
+           <section class="desktop --hovedopgave-desktop">
+               <img class="hovedopgave-img --desktopImg" src="images/hovedopgave-forside.png" alt="">
+               <img class="hovedopgave-img --desktopImg" src="images/Acoustics-desktop.png" alt="">
+               <img class="hovedopgave-img --desktopImg" src="images/Haptics-desktop.png" alt="">
+           </section>
+   
+           <section class="mobile-body --hovedopgave-mobile">
+               <h2>Mobile version</h2>
+               <section class="mobile">
+                   <img class="hovedopgave-img --mobileImg" src="images/hovedopgave-forside-mobile.png" alt="">
+                   <img class="hovedopgave-img --mobileImg" src="images/Hovedopgave-acoustic-mobile.png" alt="">
+                   <img class="hovedopgave-img --mobileImg" src="images/Hovedopgave-haptic.png" alt="">
+               </section>
+           </section>
+         </section>   
     </main>
 
     <script src="script.js"></script>
