@@ -471,8 +471,13 @@ main {
     line-height: 1.6;
 }
 
-.about-meBody p {
-    margin-bottom: var(--spacing-large);
+
+.about-me-contribution{
+    list-style-type: disc;
+    padding-left: var(--spacing-medium);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
 }
 
 .divider{
