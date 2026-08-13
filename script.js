@@ -15,5 +15,5 @@ document.addEventListener('mousemove', (e) => {
   document.body.appendChild(trail);
 
   // Remove trail after fade
-  setTimeout(() => trail.remove(), 700);
+  setTimeout(() => trail.remove(), 900);
 });
